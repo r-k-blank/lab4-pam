@@ -1,0 +1,38 @@
+name: elearning_app
+description: E-Learning application with Clean Architecture
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  get: ^4.6.5
+
+  # HTTP Client
+  http: ^0.13.5
+
+  # Functional Programming (Either type pentru error handling)
+  dartz: ^0.10.1
+
+  # UI
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Dacă ai assets (imagini locale, fonts, etc.)
+  # assets:
+  #   - assets/images/
+  #   - assets/data.json
